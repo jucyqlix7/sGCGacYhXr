@@ -1,0 +1,16 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'purple']
+chosen_color = random.choice(colors)
+
+number = random.randint(1, 10)
+
+if chosen_color == 'red' and number > 5:
+    print("The color is red and the number is greater than 5")
+elif chosen_color == 'blue' and number < 5:
+    print("The color is blue and the number is less than 5")
+else:
+    print("The color chosen is:", chosen_color)
+    print("The random number generated is:", number)
+```
